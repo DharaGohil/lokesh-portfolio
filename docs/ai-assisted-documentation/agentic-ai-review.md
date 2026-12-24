@@ -7,7 +7,6 @@ When a writer opens a Pull Request, an autonomous workflow instance executes cus
 
 ## Automated Pipeline Architecture
 
-![Automated Pipeline Flow](ai-assisted-documentation/agentic-ai-review.md)
 
 ## Sub-Agent Target Specializations
 

@@ -5,7 +5,6 @@ OmniLib House uses a single central system connected to data streams to track ev
 
 ## Core Functional Subsystems
 
-![OmniLib Architecture Diagram](assets/omnilib-arch-diagram.jpeg)
 
 ### A. Inter-Library Logistics Router (ILLR)
 The ILLR handles physical books dropped off outside their home branches. When a book native to *City A* is scanned into *City B*, the ILLR flags the book status as `In_Transit_Internal`. It then calculates inventory distribution needs across all network branches to decide whether the book should be shipped home or reassigned to a new city branch.
