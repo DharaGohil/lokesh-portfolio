@@ -39,4 +39,4 @@ Quality controls and governance for AI-generated content.
 
 Examples of automated draft reviews against documentation standards and style guidelines.
 
-➡️ [Agentic AI Review](agentic-review.md)
+➡️ [Agentic AI Review](agentic-ai-review.md)

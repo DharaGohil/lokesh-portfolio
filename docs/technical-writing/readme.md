@@ -16,10 +16,10 @@ OmniLib House resolves the logistical hurdles of managing multi-city library net
 
 Navigate through these modular documentation guides to evaluate specific writing styles based on target audiences:
 
-1. **[System Architecture Specs](/docs/01-architecture-spec.md):** Deep technical overviews and SQL data schemas designed for Systems Architects and Backend Engineers.
-2. **[Core API Reference Manual](/docs/02-api-reference.md):** Strongly-typed payload templates, headers, status frameworks, and code blocks (cURL/Python) written for Integration Developers.
-3. **[Installation & Operations Playbook](/docs/03-installation-ops-guide.md):** Plain-language technical walkthroughs, environment build steps, and server launch workflows targeted at DevOps Teams and Branch Administrators.
-4. **[Internal Librarian Runbook](/docs/04-librarian-runbook.md):** Task-focused workflows and decision-tree guides tailored for library administrators and branch managers.
-5. **[Patron User Manual](/docs/05-end-user-guide.md):** Highly accessible instructions written in clear language to guide end-users through advanced system actions (like peer-to-peer book swaps).
-6. **[Troubleshooting Matrix](/docs/06-troubleshooting-matrix.md):** Error Matrices, diagnostic commands, and recovery runbooks written for System Administrators and Customer Support Desks.
+1. **[System Architecture Specs](architecture-spec.md):** Deep technical overviews and SQL data schemas designed for Systems Architects and Backend Engineers.
+2. **[Core API Reference Manual](api-reference.md):** Strongly-typed payload templates, headers, status frameworks, and code blocks (cURL/Python) written for Integration Developers.
+3. **[Installation & Operations Playbook](installation-ops-guide.md):** Plain-language technical walkthroughs, environment build steps, and server launch workflows targeted at DevOps Teams and Branch Administrators.
+4. **[Internal Librarian Runbook](librarian-runbook.md):** Task-focused workflows and decision-tree guides tailored for library administrators and branch managers.
+5. **[Patron User Manual](user-guide.md):** Highly accessible instructions written in clear language to guide end-users through advanced system actions (like peer-to-peer book swaps).
+6. **[Troubleshooting Matrix](troubleshooting-guide.md):** Error Matrices, diagnostic commands, and recovery runbooks written for System Administrators and Customer Support Desks.
 
